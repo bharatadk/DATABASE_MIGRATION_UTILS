@@ -56,6 +56,9 @@ The fifth step was to fix and convert the data types using a script that was acc
 - http://0.0.0.0:70/fix-index.php?link=1
 - http://0.0.0.0:70/fix-index.php?link=15
 - http://0.0.0.0:70/fix-index.php?link=17
+- http://0.0.0.0:70/fix-index.php?link=18
+- http://0.0.0.0:70/fix-index.php?link=19
+- http://0.0.0.0:70/fix-index.php?link=20
 
 If successful, “Done 21” would be displayed on screen.
 
@@ -122,6 +125,9 @@ Now insert all the other databases using commad \i source.sql. Finally run the l
 If successful, “Done \*” would be displayed on screen.
 
 ## Steps to run
+
+Initialize virtualenv
+   ``` $ source venv/bin/activate ```
 
 In old Mysql:
 

@@ -61,7 +61,7 @@ def update_env_variable(key, value):
     # Modify the environment variable in memory
     os.environ[key] = value
     # Save the modified environment variable to the .env file
-    set_key("../../.env", key, value)
+    set_key("/path/to/hite_old/.env", key, value)
 
 
 def open_scripts_from_broswer(db_name):
@@ -94,6 +94,15 @@ def open_scripts_from_broswer(db_name):
     time.sleep(5)
 
     driver.get("http://0.0.0.0:70/fix-index.php?link=17")
+    time.sleep(5)
+
+    driver.get("http://0.0.0.0:70/fix-index.php?link=18")
+    time.sleep(5)
+
+    driver.get("http://0.0.0.0:70/fix-index.php?link=19")
+    time.sleep(5)
+
+    driver.get("http://0.0.0.0:70/fix-index.php?link=20")
     time.sleep(5)
 
     driver.get("http://0.0.0.0:8080/")
@@ -135,10 +144,10 @@ if __name__ == "__main__":
         time.sleep(1)
 
         run_docker_command(
-            "docker-compose -f /Users/danphe/Desktop/server-migration/HITE2021-old/docker-compose.yml down")
+            "docker-compose -f /Applications/MAMP/htdocs/hite_old/docker-compose.yml down")
 
         run_docker_command(
-            "docker-compose -f /Users/danphe/Desktop/server-migration/HITE2021-old/docker-compose.yml up -d")
+            "docker-compose -f /Applications/MAMP/htdocs/hite_old/docker-compose.yml up -d")
 
         print("🐋 Docker container restarted")
 
